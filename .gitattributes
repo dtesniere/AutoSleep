@@ -1,0 +1,6 @@
+# Projet Windows : fins de ligne CRLF dans le dossier de travail,
+# quel que soit le réglage de Git sur le PC (core.autocrlf).
+* text=auto eol=crlf
+
+*.exe binary
+*.ico binary

@@ -1,0 +1,114 @@
+﻿VEILLEAUTO - MODE D'EMPLOI
+==========================
+
+VeilleAuto met votre PC en veille quand personne ne l'utilise, et permet de
+suspendre cette veille le temps d'un téléchargement, par exemple.
+
+Il fonctionne sur Windows 10 et 11 (64 bits), sans installation et sans droits
+administrateur.
+
+
+PREMIÈRE UTILISATION
+--------------------
+
+1. Copiez VeilleAuto.exe dans un dossier où il restera, par exemple
+   Documents\VeilleAuto. Ne le lancez pas depuis une clé USB.
+2. Double-cliquez dessus.
+3. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur
+   « Informations complémentaires », puis sur « Exécuter quand même ».
+   Ce message apparaît parce que le logiciel n'est pas signé.
+
+La veille est aussitôt réglée sur 10 minutes d'inactivité. Le logiciel se
+lancera ensuite tout seul à chaque ouverture de session.
+
+Son icône est près de l'horloge. Windows 11 la cache souvent derrière la
+flèche « ^ » : cliquez sur la flèche, puis glissez l'icône sur la barre des
+tâches pour la garder visible.
+
+   Icône bleue (lune)    : la veille automatique est active.
+   Icône orange (pause)  : la veille automatique est suspendue.
+
+
+SUSPENDRE LA VEILLE
+-------------------
+
+- Cliquez sur l'icône, choisissez une durée, puis « Suspendre ».
+  Un clic droit sur l'icône permet de le faire sans ouvrir la fenêtre.
+- « +1 h » ajoute une heure, autant de fois que nécessaire.
+- « Réactiver la veille » met fin à la suspension tout de suite.
+- Pour changer de durée pendant une suspension : clic droit sur l'icône, puis
+  « Changer la durée de suspension ». Le décompte repart de zéro.
+- Une notification prévient 5 minutes avant la fin. Cliquer dessus ajoute une
+  heure.
+
+À savoir :
+
+- L'écran continue de s'éteindre normalement pendant une suspension.
+- Un redémarrage ou une fermeture de session annule toujours la suspension.
+- Vous pouvez mettre le PC en veille vous-même à tout moment. Le temps passé
+  en veille compte dans la suspension.
+- À la fin d'une suspension, un PC inutilisé peut s'endormir très vite.
+
+
+RÉGLAGES
+--------
+
+Chaque changement est appliqué tout seul : « Enregistré » s'affiche à côté.
+
+- Mise en veille après : de 1 à 240 minutes. Ce délai est remis à chaque
+  démarrage. Sur un portable, il y a un délai sur secteur et un autre sur
+  batterie.
+- Lancer au démarrage de Windows : à laisser coché pour que le délai soit
+  vérifié à chaque démarrage.
+
+
+FERMER LA FENÊTRE OU ARRÊTER LE LOGICIEL
+----------------------------------------
+
+- La croix ferme seulement la fenêtre : VeilleAuto reste actif près de
+  l'horloge, et une suspension en cours continue.
+- « Arrêter VeilleAuto » arrête le logiciel. Une suspension en cours prend fin,
+  mais le délai de veille reste réglé dans Windows.
+
+
+SI LE PC NE S'ENDORT PAS
+------------------------
+
+VeilleAuto garantit le réglage, pas l'endormissement : une vidéo, un jeu ou un
+autre logiciel peut garder le PC éveillé.
+
+Si la fenêtre indique que la veille est INACTIVE, Windows a refusé le réglage
+ou un autre logiciel l'a modifié. Sur un PC d'entreprise, il est peut-être
+verrouillé par l'administrateur.
+
+
+DONNER LE LOGICIEL À QUELQU'UN
+------------------------------
+
+1. Copiez VeilleAuto.exe et ce mode d'emploi sur une clé USB, ou partagez-les
+   par un lien de stockage en ligne. Les messageries bloquent souvent les
+   fichiers .exe.
+2. La personne suit la partie « Première utilisation » ci-dessus.
+
+Deux blocages possibles sur son PC :
+
+- Smart App Control (Windows 11) : s'il est activé, il bloque le logiciel, sans
+  exception possible pour une seule application.
+- Un antivirus peut signaler le fichier, car il n'est pas signé.
+
+
+DÉPLACER OU SUPPRIMER LE LOGICIEL
+---------------------------------
+
+Déplacer : arrêtez-le, déplacez le fichier, puis lancez-le une fois à la main
+pour que Windows retienne le nouvel emplacement.
+
+Supprimer :
+
+1. Décochez « Lancer au démarrage de Windows ».
+2. Cliquez sur « Arrêter VeilleAuto ».
+3. Supprimez VeilleAuto.exe. Vous pouvez aussi supprimer le dossier de ses
+   préférences : tapez %APPDATA%\VeilleAuto dans l'Explorateur de fichiers.
+
+Le délai de veille reste réglé dans Windows. Pour le changer : Paramètres >
+Système > Alimentation.
